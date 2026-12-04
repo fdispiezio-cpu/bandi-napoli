@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatoIl": "03/12/2026 14.12",
-  "ultimoControlloSistema": "03/12/2026 14.12",
+  "generatoIl": "04/12/2026 20.41",
+  "ultimoControlloSistema": "04/12/2026 20.41",
   "totale": 5,
   "bandi": [
     {
@@ -79,12 +79,12 @@
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/planimetria-signed.pdf"
         }
       ],
-      "hash": "6dc7bb05e7cfe0876b734371e1605cb2",
-      "stato": "NUOVO",
+      "hash": "d0d7f7c57443973d73e7356eb80b2f9c",
+      "stato": "MODIFICATO (1)",
       "dataPubblicazione": "13/11/2026 15.03",
-      "ultimaModifica": "Nessuna modifica rilevata",
-      "numModifiche": 0,
-      "cronologiaModifiche": ""
+      "ultimaModifica": "02/12/2026 15.24 (rilevata il 04/12/2026 20.41)",
+      "numModifiche": 1,
+      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -96,9 +96,21 @@
       "tipo": "Graduatoria o Esiti",
       "scadenza": "scadenza: 18 Novembre 2025 fino alle 20:00 Tempo di lettura: 1 min Condividi Facebook Twitter Link",
       "sintesi": "Bando Pubblico per la concessione temporanea di n. 109 posteggi, nell’ambito della manifestazione “Fiere di Natale 2026” che si svolgerà sul territorio della Municipalità 2 Dettagli della notizia 20 novembre 2026 - Pubblicate le graduatorie...",
-      "numPdf": 12,
-      "elencoPdf": "Disposizione Dirigenziale n. 116 del 05/11/2026 - Fiere di Natale 2026 .PDF | Bando Pubblico - Fiere di Natale 2026 .PDF | Istanza singola - Fiere di Natale 2026 .PDF | Istanza collettiva - Fiere di Natale 2026 .PDF | Riepilogo pagamenti - Fiere di Natale 2026 .PDF | Planimetrie - Fiere di Natale 2026 .PDF | Disposizione Dirigenziale n. 131 del 20/11/2026 - Approvazione graduatorie definitive .PDF | Graduatoria - Via Diaz .PDF | Graduatoria - Piazza Dante .PDF | Graduatoria - Piazza Salvo D'Acquisto .PDF | Esclusione dalla procedura .PDF | Avviso - Convocazione per scelta posteggi e istruzioni rilascio concessioni .PDF",
+      "numPdf": 15,
+      "elencoPdf": "Graduatoria | Riepilogo pagamenti | Disposizione Dirigenziale n. 133 del 27/11/2026 | Disposizione Dirigenziale n. 116 del 05/11/2026 - Fiere di Natale 2026 .PDF | Bando Pubblico - Fiere di Natale 2026 .PDF | Istanza singola - Fiere di Natale 2026 .PDF | Istanza collettiva - Fiere di Natale 2026 .PDF | Riepilogo pagamenti - Fiere di Natale 2026 .PDF | Planimetrie - Fiere di Natale 2026 .PDF | Disposizione Dirigenziale n. 131 del 20/11/2026 - Approvazione graduatorie definitive .PDF | Graduatoria - Via Diaz .PDF | Graduatoria - Piazza Dante .PDF | Graduatoria - Piazza Salvo D'Acquisto .PDF | Esclusione dalla procedura .PDF | Avviso - Convocazione per scelta posteggi e istruzioni rilascio concessioni .PDF",
       "pdfList": [
+        {
+          "nome": "Graduatoria",
+          "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Graduatoria-1.pdf"
+        },
+        {
+          "nome": "Riepilogo pagamenti",
+          "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Riepilogo-pagamenti-4_12_2026-a-10_1_2027-1.pdf"
+        },
+        {
+          "nome": "Disposizione Dirigenziale n. 133 del 27/11/2026",
+          "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Disposizione-Dirigenziale-Bando-Natale-2026_riapertura-termina.pdf"
+        },
         {
           "nome": "Disposizione Dirigenziale n. 116 del 05/11/2026 - Fiere di Natale 2026 .PDF",
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Disposizione-Dirigenziale-Bando-Natale-2026.pdf"
@@ -148,12 +160,12 @@
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/AVVISO-Convocazione-per-scelta-posteggi-e-istruzioni-rilascio-concessioni-signed.pdf"
         }
       ],
-      "hash": "6056dd284b4fdf3a80ef188dce8b2cae",
-      "stato": "NUOVO",
+      "hash": "31c2934a63bad5ff2f998c8fcf022cfb",
+      "stato": "MODIFICATO (2)",
       "dataPubblicazione": "20/11/2026 14.06",
-      "ultimaModifica": "20/11/2026 15.43",
-      "numModifiche": 1,
-      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito"
+      "ultimaModifica": "02/12/2026 15.17 (rilevata il 04/12/2026 20.41)",
+      "numModifiche": 2,
+      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026)"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
