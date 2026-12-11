@@ -1,9 +1,29 @@
 {
   "ok": true,
-  "generatoIl": "10/12/2026 02.23",
-  "ultimoControlloSistema": "10/12/2026 02.23",
-  "totale": 5,
+  "generatoIl": "11/12/2026 05.19",
+  "ultimoControlloSistema": "11/12/2026 05.19",
+  "totale": 6,
   "bandi": [
+    {
+      "dataRilevamento": "11/12/2026 05.17",
+      "provincia": "NA",
+      "comune": "Napoli",
+      "sezione": "Municipalita 2",
+      "titolo": "Aggiornamento sull’Avviso “Fiere di Natale 2026” – Municipalità 2",
+      "url": "https://www.comune.napoli.it/novita/aggiornamento-sullavviso-fiere-di-natale-2026",
+      "tipo": "Nuovo Bando o Avviso",
+      "scadenza": "Verifica nel bando",
+      "sintesi": "Aggiornamento sull’Avviso “Fiere di Natale 2026” – Municipalità 2 Dettagli della notizia Data pubblicazione: 17 Novembre 2026 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta Invia Argomenti Me...",
+      "numPdf": 0,
+      "elencoPdf": "",
+      "pdfList": [],
+      "hash": "6873d24c484042f143e12829a3e474b0",
+      "stato": "NUOVO",
+      "dataPubblicazione": "17/11/2026 15.07",
+      "ultimaModifica": "17/11/2026 16.00",
+      "numModifiche": 1,
+      "cronologiaModifiche": "1) 17/11/2026 16.00 - Aggiornamento o rettifica gia segnalata sul sito"
+    },
     {
       "dataRilevamento": "23/11/2026 23.36",
       "provincia": "NA",
@@ -80,11 +100,11 @@
         }
       ],
       "hash": "d0d7f7c57443973d73e7356eb80b2f9c",
-      "stato": "MODIFICATO (1)",
+      "stato": "MODIFICATO (2)",
       "dataPubblicazione": "13/11/2026 15.03",
-      "ultimaModifica": "02/12/2026 15.24 (rilevata il 04/12/2026 20.41)",
-      "numModifiche": 1,
-      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina"
+      "ultimaModifica": "02/12/2026 15.24 (rilevata il 11/12/2026 05.18)",
+      "numModifiche": 2,
+      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -160,12 +180,12 @@
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/AVVISO-Convocazione-per-scelta-posteggi-e-istruzioni-rilascio-concessioni-signed.pdf"
         }
       ],
-      "hash": "31c2934a63bad5ff2f998c8fcf022cfb",
-      "stato": "MODIFICATO (2)",
+      "hash": "59b2c4b071b24dcbe048ef2daf6e543b",
+      "stato": "MODIFICATO (3)",
       "dataPubblicazione": "20/11/2026 14.06",
-      "ultimaModifica": "02/12/2026 15.17 (rilevata il 04/12/2026 20.41)",
-      "numModifiche": 2,
-      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026)"
+      "ultimaModifica": "07/12/2026 19.45 (rilevata il 11/12/2026 05.18)",
+      "numModifiche": 3,
+      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
