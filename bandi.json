@@ -1,9 +1,49 @@
 {
   "ok": true,
-  "generatoIl": "15/12/2026 09.24",
-  "ultimoControlloSistema": "15/12/2026 09.24",
-  "totale": 6,
+  "generatoIl": "16/12/2026 06.01",
+  "ultimoControlloSistema": "16/12/2026 06.01",
+  "totale": 8,
   "bandi": [
+    {
+      "dataRilevamento": "16/12/2026 06.00",
+      "provincia": "NA",
+      "comune": "Napoli",
+      "sezione": "Municipalita 5",
+      "titolo": "Web Tv Comune di Napoli – Padelness, alla Mostra la fiera dello sport e benessere",
+      "url": "https://www.comune.napoli.it/novita/web-tv-comune-di-napoli-padelness-alla-mostra-la-fiera-dello-sport-e-benessere",
+      "tipo": "Nuovo Bando o Avviso",
+      "scadenza": "Verifica nel bando",
+      "sintesi": "Web Tv Comune di Napoli – Padelness, alla Mostra la fiera dello sport e benessere Dettagli della notizia Data pubblicazione: 19 Novembre 2026 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Vedi azioni Stampa Ascolta In...",
+      "numPdf": 0,
+      "elencoPdf": "",
+      "pdfList": [],
+      "hash": "7c55d02ed6d7e917e95ae8b1881c9a86",
+      "stato": "NUOVO",
+      "dataPubblicazione": "19/11/2026 15.50",
+      "ultimaModifica": "19/11/2026 16.49",
+      "numModifiche": 1,
+      "cronologiaModifiche": "1) 19/11/2026 16.49 - Aggiornamento o rettifica gia segnalata sul sito"
+    },
+    {
+      "dataRilevamento": "16/12/2026 06.00",
+      "provincia": "NA",
+      "comune": "Napoli",
+      "sezione": "Municipalita 5",
+      "titolo": "Dal 20 al 22 novembre, alla Mostra d’Oltremare, la terza edizione della Fiera Internazionale dello Sport e del Benessere",
+      "url": "https://www.comune.napoli.it/novita/dal-20-al-22-novembre-alla-mostra-doltremare-la-terza-edizione-della-fiera-internazionale-dello-sport-e-del-benessere",
+      "tipo": "Nuovo Bando o Avviso",
+      "scadenza": "Verifica nel bando",
+      "sintesi": "Dal 20 al 22 novembre, alla Mostra d’Oltremare, la terza edizione della Fiera Internazionale dello Sport e del Benessere Dettagli della notizia Tre giorni con decine di aziende espositrici, tornei di padel, più di 150 atleti da tutto il mon...",
+      "numPdf": 0,
+      "elencoPdf": "",
+      "pdfList": [],
+      "hash": "b7f7cb12578108c44b18ae945950550a",
+      "stato": "NUOVO",
+      "dataPubblicazione": "19/11/2026 16.49",
+      "ultimaModifica": "Nessuna modifica rilevata",
+      "numModifiche": 0,
+      "cronologiaModifiche": ""
+    },
     {
       "dataRilevamento": "11/12/2026 05.17",
       "provincia": "NA",
@@ -100,11 +140,11 @@
         }
       ],
       "hash": "d0d7f7c57443973d73e7356eb80b2f9c",
-      "stato": "MODIFICATO (2)",
+      "stato": "MODIFICATO (3)",
       "dataPubblicazione": "13/11/2026 15.03",
-      "ultimaModifica": "02/12/2026 15.24 (rilevata il 11/12/2026 05.18)",
-      "numModifiche": 2,
-      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito"
+      "ultimaModifica": "02/12/2026 15.24 (rilevata il 16/12/2026 06.01)",
+      "numModifiche": 3,
+      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito || 3) 02/12/2026 15.24 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -181,11 +221,11 @@
         }
       ],
       "hash": "59b2c4b071b24dcbe048ef2daf6e543b",
-      "stato": "MODIFICATO (3)",
+      "stato": "MODIFICATO (4)",
       "dataPubblicazione": "20/11/2026 14.06",
-      "ultimaModifica": "07/12/2026 19.45 (rilevata il 11/12/2026 05.18)",
-      "numModifiche": 3,
-      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina"
+      "ultimaModifica": "07/12/2026 19.45 (rilevata il 16/12/2026 06.01)",
+      "numModifiche": 4,
+      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina || 4) 07/12/2026 19.45 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
