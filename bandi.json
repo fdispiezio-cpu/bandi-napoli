@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatoIl": "16/12/2026 21.12",
-  "ultimoControlloSistema": "16/12/2026 21.12",
+  "generatoIl": "17/12/2026 18.11",
+  "ultimoControlloSistema": "17/12/2026 18.11",
   "totale": 8,
   "bandi": [
     {
@@ -140,11 +140,11 @@
         }
       ],
       "hash": "d0d7f7c57443973d73e7356eb80b2f9c",
-      "stato": "MODIFICATO (3)",
+      "stato": "MODIFICATO (4)",
       "dataPubblicazione": "13/11/2026 15.03",
-      "ultimaModifica": "02/12/2026 15.24 (rilevata il 16/12/2026 06.01)",
-      "numModifiche": 3,
-      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito || 3) 02/12/2026 15.24 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito"
+      "ultimaModifica": "02/12/2026 15.24 (rilevata il 17/12/2026 18.11)",
+      "numModifiche": 4,
+      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito || 3) 02/12/2026 15.24 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 4) 02/12/2026 15.24 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -221,11 +221,11 @@
         }
       ],
       "hash": "59b2c4b071b24dcbe048ef2daf6e543b",
-      "stato": "MODIFICATO (4)",
+      "stato": "MODIFICATO (5)",
       "dataPubblicazione": "20/11/2026 14.06",
-      "ultimaModifica": "07/12/2026 19.45 (rilevata il 16/12/2026 06.01)",
-      "numModifiche": 4,
-      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina || 4) 07/12/2026 19.45 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito"
+      "ultimaModifica": "07/12/2026 19.45 (rilevata il 17/12/2026 18.11)",
+      "numModifiche": 5,
+      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina || 4) 07/12/2026 19.45 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 5) 07/12/2026 19.45 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -262,8 +262,8 @@
       "tipo": "Nuovo Bando o Avviso",
       "scadenza": "Scadenza: entro le ore 23:59 del giorno lunedì 30 novembre 2026 Data pubblicazione: 17 Novembre 20",
       "sintesi": "Avviso pubblico per l’assegnazione dei posteggi destinati alla manifestazione “Mercatini di Natale 2026” nel territorio della Municipalità 4 Dettagli della notizia Scadenza: entro le ore 23:59 del giorno lunedì 30 novembre 2026 Data pubblic...",
-      "numPdf": 9,
-      "elencoPdf": "Disposizione Dirigenziale n. 130 del 13/11/2026 I1541_13112026_130 - Approvazione avviso .PDF | Avviso pubblico Mercatini di Natale nella Municipalità 4 .PDF | Modello istanza per singolo operatore .PDF | Modello istanza per organismi collettivi .PDF | Modello dichiarazione soci .PDF | Modello dichiarazioni espositori .PDF | Modello elenco operatori .PDF | Planimetrie dei siti .PDF | Patto d’integrità .PDF",
+      "numPdf": 10,
+      "elencoPdf": "Disposizione Dirigenziale n. 130 del 13/11/2026 I1541_13112026_130 - Approvazione avviso .PDF | Avviso pubblico Mercatini di Natale nella Municipalità 4 .PDF | Modello istanza per singolo operatore .PDF | Modello istanza per organismi collettivi .PDF | Modello dichiarazione soci .PDF | Modello dichiarazioni espositori .PDF | Modello elenco operatori .PDF | Planimetrie dei siti .PDF | Patto d’integrità .PDF | Disposizione Dirigenziale n. 149 del 15/12/2026 - Riapertura termini presentazione istanze .PDF",
       "pdfList": [
         {
           "nome": "Disposizione Dirigenziale n. 130 del 13/11/2026 I1541_13112026_130 - Approvazione avviso .PDF",
@@ -300,14 +300,18 @@
         {
           "nome": "Patto d’integrità .PDF",
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/Patto_di_integrita_MERCATINI_DI_NATALE.pdf"
+        },
+        {
+          "nome": "Disposizione Dirigenziale n. 149 del 15/12/2026 - Riapertura termini presentazione istanze .PDF",
+          "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/I1541_15122026_149-1_signed.pdf"
         }
       ],
-      "hash": "318b4af33c8ff0a97f2f3bea64b5c4bb",
-      "stato": "NUOVO",
+      "hash": "5a15930059cac620175abd18f1414e07",
+      "stato": "MODIFICATO (1)",
       "dataPubblicazione": "17/11/2026 10.00",
-      "ultimaModifica": "Nessuna modifica rilevata",
-      "numModifiche": 0,
-      "cronologiaModifiche": ""
+      "ultimaModifica": "16/12/2026 12.46 (rilevata il 17/12/2026 18.11)",
+      "numModifiche": 1,
+      "cronologiaModifiche": "1) 16/12/2026 12.46 (rilevata il 17/12/2026 18.11) - Nuovi allegati PDF (Disposizione Dirigenziale n. 149 del 15/12/2026 - Riapertura termini presentazione istanze .PDF)"
     }
   ]
 }
