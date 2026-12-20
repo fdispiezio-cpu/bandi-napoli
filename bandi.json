@@ -1,7 +1,7 @@
 {
   "ok": true,
-  "generatoIl": "19/12/2026 16.44",
-  "ultimoControlloSistema": "19/12/2026 16.44",
+  "generatoIl": "20/12/2026 17.03",
+  "ultimoControlloSistema": "20/12/2026 17.03",
   "totale": 8,
   "bandi": [
     {
@@ -140,11 +140,11 @@
         }
       ],
       "hash": "d0d7f7c57443973d73e7356eb80b2f9c",
-      "stato": "MODIFICATO (4)",
+      "stato": "MODIFICATO (5)",
       "dataPubblicazione": "13/11/2026 15.03",
-      "ultimaModifica": "02/12/2026 15.24 (rilevata il 17/12/2026 18.11)",
-      "numModifiche": 4,
-      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito || 3) 02/12/2026 15.24 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 4) 02/12/2026 15.24 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito"
+      "ultimaModifica": "02/12/2026 15.24 (rilevata il 20/12/2026 17.02)",
+      "numModifiche": 5,
+      "cronologiaModifiche": "1) 02/12/2026 15.24 (rilevata il 04/12/2026 20.41) - Modifica o rettifica del testo nella pagina || 2) 02/12/2026 15.24 (rilevata il 11/12/2026 05.18) - Data di modifica aggiornata sul sito || 3) 02/12/2026 15.24 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 4) 02/12/2026 15.24 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito || 5) 02/12/2026 15.24 (rilevata il 20/12/2026 17.02) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -221,11 +221,11 @@
         }
       ],
       "hash": "59b2c4b071b24dcbe048ef2daf6e543b",
-      "stato": "MODIFICATO (5)",
+      "stato": "MODIFICATO (6)",
       "dataPubblicazione": "20/11/2026 14.06",
-      "ultimaModifica": "07/12/2026 19.45 (rilevata il 17/12/2026 18.11)",
-      "numModifiche": 5,
-      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina || 4) 07/12/2026 19.45 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 5) 07/12/2026 19.45 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito"
+      "ultimaModifica": "07/12/2026 19.45 (rilevata il 20/12/2026 17.02)",
+      "numModifiche": 6,
+      "cronologiaModifiche": "1) 20/11/2026 15.43 - Aggiornamento o rettifica gia segnalata sul sito || 2) 02/12/2026 15.17 (rilevata il 04/12/2026 20.41) - Nuovi allegati PDF (Graduatoria, Riepilogo pagamenti, Disposizione Dirigenziale n. 133 del 27/11/2026) || 3) 07/12/2026 19.45 (rilevata il 11/12/2026 05.18) - Modifica o rettifica del testo nella pagina || 4) 07/12/2026 19.45 (rilevata il 16/12/2026 06.01) - Data di modifica aggiornata sul sito || 5) 07/12/2026 19.45 (rilevata il 17/12/2026 18.11) - Data di modifica aggiornata sul sito || 6) 07/12/2026 19.45 (rilevata il 20/12/2026 17.02) - Data di modifica aggiornata sul sito"
     },
     {
       "dataRilevamento": "23/11/2026 23.35",
@@ -237,20 +237,24 @@
       "tipo": "Nuovo Bando o Avviso",
       "scadenza": "scadenza: 06 Gennaio 2027 Tempo di lettura: 1 min Condividi Facebook Twitter Linkedin Whatsapp Ved",
       "sintesi": "Dispositivo di circolazione temporaneo in via Pietrarsa per i mercatini di Natale 2026 Dettagli della notizia Dal 28 novembre 2026 fino al 6 gennaio 2027, secondo il calendario indicato Data pubblicazione: 23 Novembre 2026 Data scadenza: 06...",
-      "numPdf": 1,
-      "elencoPdf": "O.D. n. 2048 del 23/11/2026 .PDF",
+      "numPdf": 2,
+      "elencoPdf": "O.D. n. 2198 del 18/12/2026 - Integrazione dispositivo .PDF | O.D. n. 2048 del 23/11/2026 .PDF",
       "pdfList": [
+        {
+          "nome": "O.D. n. 2198 del 18/12/2026 - Integrazione dispositivo .PDF",
+          "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/allegato1797610334.pdf"
+        },
         {
           "nome": "O.D. n. 2048 del 23/11/2026 .PDF",
           "url": "https://static-www.comune.napoli.it/wp-content/uploads/2026/11/allegato1795427239.pdf"
         }
       ],
-      "hash": "55cebb219a0cd12372551b925c9652ce",
-      "stato": "NUOVO",
+      "hash": "dfc5c7f6bc71112293a6ae706f5b1540",
+      "stato": "MODIFICATO (2)",
       "dataPubblicazione": "23/11/2026 12.17",
-      "ultimaModifica": "23/11/2026 12.42",
-      "numModifiche": 1,
-      "cronologiaModifiche": "1) 23/11/2026 12.42 - Aggiornamento o rettifica gia segnalata sul sito"
+      "ultimaModifica": "20/12/2026 17.02",
+      "numModifiche": 2,
+      "cronologiaModifiche": "1) 23/11/2026 12.42 - Aggiornamento o rettifica gia segnalata sul sito || 2) 20/12/2026 17.02 - Nuovi allegati PDF (O.D. n. 2198 del 18/12/2026 - Integrazione dispositivo .PDF)"
     },
     {
       "dataRilevamento": "23/11/2026 23.34",
@@ -307,11 +311,11 @@
         }
       ],
       "hash": "5a15930059cac620175abd18f1414e07",
-      "stato": "MODIFICATO (1)",
+      "stato": "MODIFICATO (2)",
       "dataPubblicazione": "17/11/2026 10.00",
-      "ultimaModifica": "16/12/2026 12.46 (rilevata il 17/12/2026 18.11)",
-      "numModifiche": 1,
-      "cronologiaModifiche": "1) 16/12/2026 12.46 (rilevata il 17/12/2026 18.11) - Nuovi allegati PDF (Disposizione Dirigenziale n. 149 del 15/12/2026 - Riapertura termini presentazione istanze .PDF)"
+      "ultimaModifica": "16/12/2026 12.46 (rilevata il 20/12/2026 17.02)",
+      "numModifiche": 2,
+      "cronologiaModifiche": "1) 16/12/2026 12.46 (rilevata il 17/12/2026 18.11) - Nuovi allegati PDF (Disposizione Dirigenziale n. 149 del 15/12/2026 - Riapertura termini presentazione istanze .PDF) || 2) 16/12/2026 12.46 (rilevata il 20/12/2026 17.02) - Data di modifica aggiornata sul sito"
     }
   ]
 }
